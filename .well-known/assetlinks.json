@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.babairoynetwork_ai.twa",
+        "sha256_cert_fingerprints": ["D4:BA:64:E9:27:FB:4A:9D:41:89:E0:40:64:1E:E0:90:A2:3F:AC:B8:02:CB:6F:5E:D4:40:E0:E0:8C:AB:4E:E6"]
+      }
+    }]
